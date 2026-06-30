@@ -51,6 +51,6 @@
     "globals": "^16.0.0",
     "tw-animate-css": "^1.3.0",
     "typescript": "*",
-    "vite": "^6.3.5"
+    "vite": "^6.4.3"
   }
 }
